@@ -1,0 +1,22 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8PAAAAAE9ERA8AAAAAT0REDwAAAPD///////8A8ERET0RE9ADwZElP9P//APBkSU/0AAAA8GRJT/T//wDwZElPRET0APD///////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "among uss"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB3cgIAAAAAACJ3BwAAAAAi199yd3cAAHL3/3J3JwAActffIgAAAABy+f9yAAAAAGLZ3yd3JwAAIvf9J3dyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "zombie"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAACgqqoAAAAAoAoAoAoAAAAKCgAACgAAqgAKAAAKAKAAAAoAAAoAAAAACgAACgAAAACgqqoAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAAAAKAAAAAKAAAAoAAACgCgAACgAAqgoAAAAKAKoAAAAAAKqqAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "67"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
